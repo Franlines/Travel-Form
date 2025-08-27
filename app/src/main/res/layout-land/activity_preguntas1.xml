@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#B5EEF1"
+    android:orientation="vertical"
+    tools:context=".Preguntas1">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="140dp"
+        android:layout_marginHorizontal="20dp"
+        android:background="#A2DAD1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tittle"
+            style="@style/AppTextStyle.Title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="serif"
+            android:text="@string/Pagina1TextTitle"
+            android:textAppearance="@style/AppTextStyle.Title"
+            android:textColor="#FF3300" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/subtittle"
+                android:layout_width="967dp"
+                android:layout_height="82dp"
+                android:layout_weight="1"
+                android:text="@string/Pagina1TextSubtittle"
+                android:textAlignment="center"
+                android:textAppearance="@style/AppTextStyle.Question"
+                android:textSize="40sp" />
+
+            <ImageView
+                android:id="@+id/imageView"
+                android:layout_width="match_parent"
+                android:layout_height="82dp"
+                android:layout_weight="1"
+                app:srcCompat="@mipmap/ic_launcher" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tv1"
+        style="@style/AppTextStyle.NormalText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="20dp"
+        android:text="@string/Pagina1.TextView"
+        android:textAlignment="center"
+        android:textSize="30sp" />
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="18dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="20dp"
+        android:orientation="horizontal">
+
+        <EditText
+            android:id="@+id/etName"
+            style="@style/AppTextStyle.NormalText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="10dp"
+            android:layout_weight="1"
+            android:ems="10"
+            android:hint="@string/Pagina1.EditTextNameHint"
+            android:inputType="text"
+            android:textColorHint="#303030"
+            android:textSize="18dp" />
+
+        <EditText
+            android:id="@+id/etEmail"
+            style="@style/AppTextStyle.NormalText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="10dp"
+            android:layout_marginHorizontal="20dp"
+            android:layout_weight="1"
+            android:ems="10"
+            android:hint="@string/Pagina1.EditTextEmailHint"
+            android:inputType="textEmailAddress"
+            android:textColorHint="#303030"
+            android:textSize="18dp" />
+
+    </LinearLayout>
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="50dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginHorizontal="20dp"
+        android:orientation="horizontal">
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/continueButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="80dp"
+            android:background="@drawable/button"
+            android:onClick="siguiente"
+            android:text="@string/Pagina1.ContinueButton" />
+    </LinearLayout>
+
+
+</LinearLayout>

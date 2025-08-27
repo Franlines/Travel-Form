@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/backgroundActivities"
+    tools:context=".Preguntas4">
+
+    <ProgressBar
+        android:id="@+id/progressBar3"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:layout_marginHorizontal="20dp"
+        android:max="100"
+        android:progress="60"
+        android:progressTint="#E58627" />
+
+    <View
+        android:id="@+id/divider"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="?android:attr/listDivider"
+        android:backgroundTint="#950B0707"
+        android:foregroundTint="#F44336" />
+
+    <TextView
+        android:id="@+id/Pagina4.FirstQuestion"
+        style="@style/AppTextStyle.Question"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="¿En que estación del año prefieres ir?"
+        android:textSize="25sp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <ImageButton
+            android:id="@+id/ivWinter"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_weight="1"
+            android:background="#00FFFFFF"
+            android:contentDescription="Winter"
+            android:onClick="elegir"
+            android:scaleType="fitCenter"
+            android:tintMode="src_over"
+            app:srcCompat="@drawable/invierno" />
+
+        <ImageButton
+            android:id="@+id/ivSpring"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_weight="1"
+            android:background="#00FFFFFF"
+            android:contentDescription="Spring"
+            android:onClick="elegir"
+            android:scaleType="fitCenter"
+            android:tintMode="src_over"
+            app:srcCompat="@drawable/primavera" />
+
+        <ImageButton
+            android:id="@+id/ivSummer"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_weight="1"
+            android:background="#00FFFFFF"
+            android:contentDescription="Summer"
+            android:onClick="elegir"
+            android:scaleType="fitCenter"
+            android:tintMode="src_over"
+            app:srcCompat="@drawable/verano" />
+
+        <ImageButton
+            android:id="@+id/ivAutum"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_weight="1"
+            android:background="#00FFFFFF"
+            android:contentDescription="Autum"
+            android:onClick="elegir"
+            android:scaleType="fitCenter"
+            android:tintMode="src_over"
+            app:srcCompat="@drawable/oto_o" />
+    </LinearLayout>
+
+    <View
+        android:id="@+id/divider8"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="?android:attr/listDivider" />
+
+    <TextView
+        android:id="@+id/Pregunta4.SecondQuestion"
+        style="@style/AppTextStyle.Question"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:text="¿Que duración sería?"
+        android:textSize="25sp" />
+
+    <RadioGroup
+        android:id="@+id/DuracionRadioGroup"
+        android:layout_width="match_parent"
+        android:layout_height="37dp"
+        android:orientation="horizontal">
+
+        <RadioButton
+            android:id="@+id/dayRadio"
+            style="@style/AppTextStyle.NormalText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Dias"
+            android:textSize="20sp" />
+
+        <RadioButton
+            android:id="@+id/weekRadio"
+            style="@style/AppTextStyle.NormalText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Semanas"
+            android:textSize="20sp" />
+
+        <RadioButton
+            android:id="@+id/monthRadio"
+            style="@style/AppTextStyle.NormalText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Meses"
+            android:textSize="20sp" />
+    </RadioGroup>
+
+    <SeekBar
+        android:id="@+id/seekBar"
+        style="@style/Widget.AppCompat.SeekBar.Discrete"
+        android:layout_width="match_parent"
+        android:layout_height="26dp"
+        android:max="10"
+        android:min="1"
+        android:progress="3"
+        android:progressTint="#303030"
+        android:thumbTint="#F29828" />
+
+
+    <TextView
+        android:id="@+id/TVDuracion"
+        style="@style/AppTextStyle.NormalText"
+        android:layout_width="match_parent"
+        android:layout_height="43dp"
+        android:text=" "
+        android:textSize="20sp" />
+
+    <View
+        android:id="@+id/divider9"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="?android:attr/listDivider" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="horizontal">
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/continueButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="80dp"
+            android:background="@drawable/button"
+            android:onClick="siguiente"
+            android:text="Continuar" />
+
+    </LinearLayout>
+
+</LinearLayout>

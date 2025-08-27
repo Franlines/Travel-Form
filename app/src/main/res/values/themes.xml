@@ -1,0 +1,35 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.ProyectoAndroid" parent="Theme.Material3.DayNight.NoActionBar"> </style>
+
+    <style name="AppTextStyle.Title" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">serif</item>
+        <item name="android:textSize">40sp</item>
+        <item name="android:textColor"> #FF5F00 </item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAlignment">center</item>
+    </style>
+
+    <style name="AppTextStyle.Question" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">serif</item>
+        <item name="android:textColor">#FF5F00</item>
+        <item name="android:textSize">35sp</item>
+        <item name="android:textAlignment">center</item>
+    </style>
+
+    <style name="AppTextStyle.NormalText" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">serif</item>
+        <item name="android:textSize">25sp</item>
+        <item name="android:textColor">#303030</item>
+        <item name="android:textAlignment">center</item>
+    </style>
+
+    <style name="AppTextStyle.ResumeText" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">serif</item>
+        <item name="android:textColor">#FF5F00</item>
+        <item name="android:textSize">25sp</item>
+        <item name="android:textAlignment">center</item>
+    </style>
+
+
+    <style name="Theme.ProyectoAndroid" parent="Base.Theme.ProyectoAndroid" />
+</resources>

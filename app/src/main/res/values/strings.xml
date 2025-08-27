@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">TravelGo</string>
+
+    <string name="ContinueButton">CONTINUAR</string>
+
+    <!--Página 1-->
+    <string name="Pagina1TextTitle">¿No sabes a donde viajar?</string>
+    <string name="Pagina1TextSubtittle">ELEGIMOS POR TÍ</string>
+    <string name="Pagina1.TextView"> Pero antes, cuentanos un poco sobre tí</string>
+    <string name="Pagina1.EditTextNameHint">Introduce tu nombre</string>
+    <string name="Pagina1.EditTextEmailHint">Introduce tu correo electronico</string>
+    <string name="Pagina1.ContinueButton">COMENZAR TEST</string>
+
+    <!--Página 2-->
+    <string name="Pagina2.FirstQuestionText">¿Qué tipo de lugar quieres visitar?</string>
+    <string name="Pagina2.TextViewRural">Rural</string>
+    <string name="Pagina2.TextViewUrbano">Urbano</string>
+    <string name="Pagina2.SecondQuestionText">¿Qué presupuesto tienes pensado?</string>
+
+    <!--Pagina 3-->
+    <string name="Pagina3.FirstQuestion">¿Quieres un viaje a España o por Europa?</string>
+    <string name="Pagina3.SecondQuestion">¿Prefieres playa o montaña?</string>
+
+    <!--Pagina Resumen -->
+    <string name="Resumen.Name">Nombre</string>
+    <string name="Resumen.Email">Email</string>
+    <string name="Resumen.Urban">Urbano o Rural</string>
+    <string name="Resumen.Budget">Presupuesto</string>
+    <string name="Resumen.Destination">Europa o España</string>
+    <string name="Resumen.Terrein">Playa o Montaña</string>
+    <string name="Resumen.Season">Estación</string>
+    <string name="Resumen.Duration">Duración</string>
+    <string name="Resumen.People">Nº de personas</string>
+    <string name="Resumen.Vehicule">Vehiculo</string>
+
+
+    <string-array name="Vehiculos_spinner">
+        <item>Autobus</item>
+        <item>Taxi</item>
+        <item>Avión</item>
+        <item>Barco</item>
+        <item>Coche de alquiler</item>
+        <item>Uber</item>
+    </string-array>
+
+
+</resources>

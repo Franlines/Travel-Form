@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:background="@color/backgroundActivities"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".Preguntas5">
+
+    <ProgressBar
+        android:id="@+id/progressBar4"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:layout_marginHorizontal="20dp"
+        android:max="100"
+        android:progress="80"
+        android:progressTint="#E58627" />
+
+    <TextView
+        android:id="@+id/textView12"
+        style="@style/AppTextStyle.Question"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="20dp"
+        android:text="¿Cuántas personas sois?" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="151dp"
+        android:layout_marginHorizontal="20dp"
+        android:orientation="horizontal">
+
+        <ImageButton
+            android:id="@+id/ivPerson"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_margin="8dp"
+            android:background="#00FFFFFF"
+            android:scaleType="fitCenter"
+            app:srcCompat="@drawable/persona" />
+
+        <LinearLayout
+            android:layout_width="173dp"
+            android:layout_height="match_parent"
+            android:layout_gravity="center_horizontal"
+            android:layout_weight="1"
+            android:gravity="center|top"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvPerson"
+                style="@style/AppTextStyle.NormalText"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:text="TextView" />
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="37dp" />
+
+            <SeekBar
+                android:id="@+id/seekBarPersonas"
+                style="@style/Widget.AppCompat.SeekBar.Discrete"
+                android:layout_width="match_parent"
+                android:layout_height="37dp"
+                android:max="10"
+                android:min="1"
+                android:progress="3"
+                android:progressTint="#303030"
+                android:thumbTint="#F29828" />
+
+        </LinearLayout>
+
+        <ImageButton
+            android:id="@+id/ivPersonas"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_margin="8dp"
+            android:background="#00FFFFFF"
+            android:scaleType="fitCenter"
+            app:srcCompat="@drawable/grupo" />
+    </LinearLayout>
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="33dp"
+        android:layout_marginHorizontal="20dp" />
+
+    <TextView
+        android:id="@+id/textView15"
+        style="@style/AppTextStyle.Question"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="20dp"
+        android:text="¿Necesitas un medio de transporte?" />
+
+    <CheckBox
+        android:id="@+id/cbSpinner"
+        style="@style/AppTextStyle.NormalText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="20dp"
+        android:layout_marginVertical="5dp"
+        android:buttonTint="#303030"
+        android:checked="false"
+        android:text="Sí, lo necesito"
+        android:textAlignment="gravity" />
+
+    <Spinner
+        android:id="@+id/spVehiculos"
+        style="@style/Widget.AppCompat.Spinner.Underlined"
+        android:layout_width="match_parent"
+        android:layout_height="42dp"
+        android:layout_marginHorizontal="20dp"
+        android:backgroundTint="#664FA3"
+        android:foregroundTint="#000000"
+        android:popupBackground="#303030"
+        android:visibility="invisible" />
+
+    <Space
+        android:background="#303030"
+        android:layout_width="match_parent"
+        android:layout_height="104dp" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/continueButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="20dp"
+        android:background="@drawable/button"
+        android:onClick="siguiente"
+        android:text="Continuar" />
+</LinearLayout>
